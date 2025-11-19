@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>TUGAS UAS WEB HOBI</title>
+
+<!-- FONT -->
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..900;1,400..900&display=swap" rel="stylesheet">
+
+<!-- BOOTSTRAP -->
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+<!-- AOS ANIMATION -->
+<link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+
+<style>
+    body {
+        font-family: "Playfair Display", serif;
+        background-color: #fafafa;
+    }
+
+    /* HERO SECTION MODERN */
+    .hero {
+        background: url('images/hero.png') center/cover no-repeat;
+        height: 80vh;
+        position: relative;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        color: white;
+    }
+
+    .hero-overlay {
+        background: linear-gradient(
+                  rgba(0,0,0,0.5),
+              rgba(0,0,0,0.2)
+          );
+        position: absolute;
+        top: 0;
+        left: 0;
+        height: 100%;
+        width: 100%;
+    }
+
+    .hero-content {
+        position: relative;
+        z-index: 2;
+        text-align: center;
+    }
+
+    .hero h1 {
+        font-size: 3.5rem;
+        font-weight: 700;
+    }
+    
+    .hero p {
+        font-size: 1.25rem;
+    }
+
+    section {
+    background-color: var(--cream);
+    padding: 60px 0;
+    border-radius: 20px;
+    }
+
+    .card {
+      border: none;
+      border-radius: 20px;
+      overflow: hidden;
+      background: white;
+      box-shadow: 0 8px 25px rgba(0,0,0,0.08);
+      transition: transform .35s ease, box-shadow .35s ease;
+    }
+    .card img {
+        width: 100%;
+        height: 250px;
+        object-fit: cover;
+        transition: transform .45s ease;
+    }
+    
+    .card:hover img {
+        transform: translateY(-8px);
+        box-shadow: 0 16px 35px rgba(0,0,0,0.16);
+    }
+
+    footer {
+        margin-top: 80px;
+        padding: 25px 0;
+        font-size: 0.9rem;
+    }
+
+    
+    .btn-feminim {
+    background-color: #8b1527;
+    color: white;
+    border-radius: 12px;
+    border: none;
+    transition: .3s;
+    }
+    .btn-feminim:hover {
+    background-color: #ad4058;
+    color: white;
+}
+</style>
+</head>
+
+<body>
+
+<!-- HERO SECTION -->
+<section class="hero">
+    <div class="hero-overlay"></div>
+    <div class="hero-content" data-aos="fade-up">
+        <h1>Nyalain Kompor, Matiin Stress</h1>
+        <p>Masak itu caraku menenagkan diri.</p>
+        <a href="#galeri" class="btn btn-feminim px-4 py-2 mt-3 fw-semibold">
+          Sini lihat galeri masakku
+        </a>
+    </div>
+</section>
+
+<!-- SECTION: GALERI -->
+<section class="container mt-5" id="galeri">
+    <h2 class="text-center fw-bold mb-4" data-aos="fade-up">Galeri Masakku</h2>
+
+    <div class="row g-4 mb-4">
+        <div class="col-md-4" data-aos="zoom-in">
+            <div class="card shadow-sm border-0 rounded-4">
+                <img src="images/gallery1.png" class="card-img-top rounded-top-4">
+                <div class="card-body text-center">
+                    <h5 class="fw-bold">Sambal Goreng Garam Khas Betawi</h5>
+                    <p class="text-muted">"sensasi pedas segar, aroma bawang yang wangi, dan gurih garam yang bikin setiap suapan terasa “meledak” di mulut. 
+                       orang Betawi bilang, “kalau udah makan pakai sambel garem, lauk sederhana pun jadi luar biasa"</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="col-md-4" data-aos="zoom-in" data-aos-delay="150">
+            <div class="card shadow-sm border-0 rounded-4">
+                <img src="images/gallery2.png" class="card-img-top rounded-top-4">
+                <div class="card-body text-center">
+                    <h5 class="fw-bold">Nasi Gila</h5>
+                    <p class="text-muted">"ini merupakan comvort food aku kalo lagi bingung mau makan apa
+                      dan cuman ada sosis dan sayur di kulkas. Aku bikin ini karena enak untuk dihidangkan
+                      dengan nasi hangat.”</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="col-md-4" data-aos="zoom-in" data-aos-delay="300">
+            <div class="card shadow-sm border-0 rounded-4">
+                <img src="images/gallery3.png" class="card-img-top rounded-top-4">
+                <div class="card-body text-center">
+                    <h5 class="fw-bold">Ayam Teriyaki</h5>
+                    <p class="text-muted">"Ayam teriyaki ini aku masak pas lagi pengin makan ayam yang simpel tapi enak banget. 
+                      Saus teriyakinya manis-gurih, nempel ke ayamnya, dan bikin suapan pertama langsung mau nambah lagi"</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="row g-4">
+        <div class="col-md-4" data-aos="zoom-in">
+            <div class="card shadow-sm border-0 rounded-4">
+                <img src="images/gallery4.png.jpeg" class="card-img-top rounded-top-4">
+                <div class="card-body text-center">
+                    <h5 class="fw-bold">Dimsum</h5>
+                    <p class="text-muted">"Dimsum ini aku buat pas lagi pengin yang gurih-gurih comfort food. Lembut, juicy bikin nagih. 
+                      Cocok banget buat temen santai, ngemil malem, atau pas lagi nonton bareng teman"</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="col-md-4" data-aos="zoom-in" data-aos-delay="150">
+            <div class="card shadow-sm border-0 rounded-4">
+                <img src="images/gallery5.png.jpeg" class="card-img-top rounded-top-4">
+                <div class="card-body text-center">
+                    <h5 class="fw-bold">Fudgy Brownies</h5>
+                    <p class="text-muted">"Cemilan ini aku buat ketika lagi carving manis banget.
+                      Rasanya manis, tekstur lembut, fudgy, dan coklatnya nagih banget.”</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="col-md-4" data-aos="zoom-in" data-aos-delay="300">
+            <div class="card shadow-sm border-0 rounded-4">
+                <img src="images/gallery6.jpeg" class="card-img-top rounded-top-4">
+                <div class="card-body text-center">
+                    <h5 class="fw-bold">Cimol Keju</h5>
+                    <p class="text-muted">“Cimol keju ini aku buat untuk cemilan keluarga—simple, renyah di luar, kenyal di dalam, dan kejunya bikin semuanya makin lahap. 
+                      Cocok banget disantap bareng sambil ngobrol santai di rumah.”</p>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+
+
+<!-- FOOTER -->
+<footer class="text-dark text-center py-3" style="background-color: #f2f2f2;">
+    &copy; 2025 Website Memasak — 
+</footer>
+
+<!-- JS -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+<script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+<script>AOS.init();</script>
+
+</body>
+</html>
